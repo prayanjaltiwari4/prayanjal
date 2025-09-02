@@ -1,1 +1,1 @@
-this is my first git respositery
+this is my first git repositery
